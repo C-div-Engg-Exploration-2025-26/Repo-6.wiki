@@ -27,21 +27,24 @@ Create a step climbing robot that can move efficiently over stairs and uneven su
 | 19 | What shape will the bot follow? | Compact cuboid |  |  | Yes |
 | 20 | Should the bot be portable and lightweight? | Yes | Yes |  |  |
 
-# BASIC SURVEY AND REQUIREMENTS
-# Activity 1
+## 3.2 Basic Survey and Requirements
 
-| Sl.No | Functions from User Perspective | Functions from Designer Perspective |
-|--------|--------------------------------|------------------------------------|
-| 1 | The bot should climb steps efficiently without getting stuck | Provide high torque DC geared motors and differential drive mechanism |
-| 2 | The bot should be easy to control remotely | Implement Bluetooth-based wireless control using ESP32 |
-| 3 | The bot should climb different heights of standard steps | Design suitable step-climbing wheel geometry |
-| 4 | The bot should remain stable while climbing | Lower the center of gravity and optimize weight distribution |
-| 5 | The bot should operate wirelessly | Use Bluetooth communication between user and robot |
-| 6 | The bot should be lightweight and portable | Use compact acrylic chassis and lightweight components |
-| 7 | The bot should run for a sufficient duration | Use a 12V Li-ion battery with 45–60 minutes backup |
-| 8 | The bot should carry small loads | Select motors with adequate torque and strong chassis support |
-| 9 | The bot should be safe during operation | Ensure proper wiring and stable control algorithms |
-| 10 | The bot should move smoothly without jerks | Optimize motor control and wheel synchronization |
+### Basic Survey
+
+A survey was conducted among students and potential users to identify the expectations from a step-climbing robot. Based on the responses, the following requirements were obtained:
+
+| Sl.No | Requirement |
+|--------|-------------|
+| 1 | The robot should climb stairs without external support. |
+| 2 | The robot should maintain balance during ascent and descent. |
+| 3 | The robot should be easy to operate by a beginner. |
+| 4 | The robot should be compact enough to move in narrow spaces. |
+| 5 | The robot should consume minimum power during operation. |
+| 6 | The robot should be capable of carrying useful payloads. |
+| 7 | The robot should be durable and resistant to minor impacts. |
+| 8 | The robot should provide smooth movement on flat surfaces as well as stairs. |
+| 9 | The robot should be affordable for educational and research purposes. |
+| 10 | The robot should be easy to maintain and repair. |
 
 ## Identifying Client's Objectives
 
