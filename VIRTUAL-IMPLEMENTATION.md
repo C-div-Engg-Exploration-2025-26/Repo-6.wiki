@@ -147,5 +147,28 @@ R -- No --> Q
 R -- Yes --> S[Stop Motors]
 S --> T([End])
 ```
-## BILL OF MATERIALS
+## 6.5 Bill of Materials
+
+| Sl.No | Part Name / Drawing | Name of Consumable | Specification | Qty |
+|--------|--------------------|-------------------|--------------|-----|
+| 1 | Chassis | Acrylic Sheet | 27008.39 mm², 4 mm thickness | 1 |
+| 2 | Body (X-1) | Acrylic Sheet | 15000 mm², 4 mm thickness | 2 |
+| 3 | Body (X-2) | Acrylic Sheet | 9940 mm², 4 mm thickness | 2 |
+| 4 | Bottom (B-1) | Acrylic Sheet | 26508.40 mm², 4 mm thickness | 1 |
+| 5 | L-Clamps | L-Clamps | 1/2 inch | 8 |
+| 6 | Bolts | Nut-Bolts | 10 mm | 8 |
+| 7 | Side-1 | Acrylic Sheet | 918.05 cm² | 2 |
+| 8 | Side-2 | Acrylic Sheet | 254.44 cm² | 2 |
+| 9 | Bottom | Acrylic Sheet | 150.79 cm² | 1 |
+| 10 | Motor Connection | Zig-Zag Wheel | Standard Size | 4 |
+| 11 | Motor Connection | C-Clamps | Standard Size | 4 |
+| 12 | Chassis | Acrylic Sheet | 2900 mm² | 1 |
+| 13 | Steps | Foam Sheet | 8 mm Thickness | 1 |
+| 14 | Steps | Nails | Standard Size | 20 |
+| 15 | Steps | Feviquick | 1 Tube | 1 |
+| 16 | Steps | Hinges | Standard Size | 2 |
+| 17 | Screw | Screw | 3 mm Diameter × 15 mm Length | 10 |
+
+
+
 
