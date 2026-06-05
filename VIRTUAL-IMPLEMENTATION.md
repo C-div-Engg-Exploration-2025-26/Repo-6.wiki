@@ -8,6 +8,11 @@
 
 <img width="900" height="536" alt="PIC2" src="https://github.com/user-attachments/assets/7d81251f-a0fa-4df5-85e1-7781c4d65286" />
 
+### WHEELS
+
+<img width="1080" height="808" alt="c2" src="https://github.com/user-attachments/assets/f36be0e1-706c-4f07-b71d-77232d9ab8de" />
+
+
 ### Wheel support bracket/bearing Mount
 
 <img width="900" height="540" alt="pic3" src="https://github.com/user-attachments/assets/deca148e-8be9-47f4-8f85-ff88dc12b5e2" />
@@ -46,7 +51,7 @@
 
 ### step climbing wheel assembly
 
-<img width="1080" height="2092" alt="3d1" src="https://github.com/user-attachments/assets/d2f1e2d8-8044-4620-825f-fd89b572bdb6" />
+<img width="8090" height="2092" alt="3d1" src="https://github.com/user-attachments/assets/d2f1e2d8-8044-4620-825f-fd89b572bdb6" />
 
 ### battery/electronics housing box
 
@@ -102,7 +107,7 @@
 
 ### step-climbing robot chassis assembly
 
-<img width="818" height="1599" alt="3d15" src="https://github.com/user-attachments/assets/b78ba8de-149b-47e0-ae8c-24ab0e2c6fe6" />
+<img width="8118" height="1599" alt="3d15" src="https://github.com/user-attachments/assets/b78ba8de-149b-47e0-ae8c-24ab0e2c6fe6" />
 
 ## FLOWCHART
 
