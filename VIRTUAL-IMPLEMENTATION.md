@@ -1,9 +1,5 @@
 ## 2D SKETCHES OF ALL PARTS
 
-### Step-climbing wheel assembly
-
-<img width="900" height="488" alt="PIC1" src="https://github.com/user-attachments/assets/e616c23f-1d55-4473-9577-487543f410fd" />
-
 ### Battery/electronics housing box
 
 <img width="900" height="536" alt="PIC2" src="https://github.com/user-attachments/assets/7d81251f-a0fa-4df5-85e1-7781c4d65286" />
@@ -12,22 +8,9 @@
 
 <img width="1080" height="808" alt="c2" src="https://github.com/user-attachments/assets/f36be0e1-706c-4f07-b71d-77232d9ab8de" />
 
-
-### Wheel support bracket/bearing Mount
-
-<img width="900" height="540" alt="pic3" src="https://github.com/user-attachments/assets/deca148e-8be9-47f4-8f85-ff88dc12b5e2" />
-
 ### Shaft/axle rod
 
 <img width="900" height="360" alt="pic4" src="https://github.com/user-attachments/assets/098dbbe7-c826-46f4-a1a0-ce91cad6ded6" />
-
-### Clevis Link/Connecting Link
-
-<img width="900" height="496" alt="pic5" src="https://github.com/user-attachments/assets/707d3591-1227-4c88-9ff8-cef04b42b4d4" />
-
-### Space block/Mounting Block
-
-<img width="900" height="516" alt="pic6" src="https://github.com/user-attachments/assets/5d0660c8-50f0-43a9-948b-6fa6028f70e4" />
 
 ### Main chassis plate
 
@@ -49,10 +32,6 @@
 
 ### 3D PARTS
 
-### step climbing wheel assembly
-
-<img width="8090" height="2092" alt="3d1" src="https://github.com/user-attachments/assets/d2f1e2d8-8044-4620-825f-fd89b572bdb6" />
-
 ### battery/electronics housing box
 
 <img width="824" height="1600" alt="3d 2" src="https://github.com/user-attachments/assets/8e288bd0-22b5-4f6a-ba5f-09ac88d53472" />
@@ -65,21 +44,10 @@
 
 <img width="826" height="1600" alt="3d 4" src="https://github.com/user-attachments/assets/8255e2ff-dfa6-425a-80f3-dee77c178f5e" />
 
-### Clevis link/Connecting link
-
-<img width="826" height="1600" alt="3d5" src="https://github.com/user-attachments/assets/92357203-ab0c-4297-8337-f92286e14639" />
-
-### Space block/mounting block
-
-<img width="824" height="1600" alt="3d6" src="https://github.com/user-attachments/assets/3d609845-31e0-4d21-914a-991ef879ae52" />
 
 ### axle rod
 
 <img width="822" height="1600" alt="3d7" src="https://github.com/user-attachments/assets/03762663-ccfe-4846-997a-0f57ab754d87" />
-
-### Wheel support Brackets/Bearing mount
-
-<img width="1080" height="2096" alt="3d8" src="https://github.com/user-attachments/assets/7e9af0ee-b86a-44e7-9373-5337438f2b0e" />
 
 ### Side chassis panel
 
